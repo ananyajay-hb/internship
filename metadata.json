@@ -1,0 +1,5 @@
+{
+  "name": "Smart Study Timer",
+  "description": "A productivity-focused study timer with AI-powered focus mantras and session analysis using Gemini.",
+  "requestFramePermissions": []
+}
